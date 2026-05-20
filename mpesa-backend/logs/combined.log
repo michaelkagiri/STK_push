@@ -1,0 +1,53 @@
+{"level":"info","message":"🚀 M-Pesa server running on port 3000","timestamp":"2026-05-18 15:09:23"}
+{"level":"info","message":"📱 Environment: sandbox","timestamp":"2026-05-18 15:09:23"}
+{"level":"info","message":"🔗 Health check: http://localhost:3000/health","timestamp":"2026-05-18 15:09:23"}
+{"level":"info","message":"🚀 M-Pesa server running on port 3000","timestamp":"2026-05-18 15:09:49"}
+{"level":"info","message":"📱 Environment: sandbox","timestamp":"2026-05-18 15:09:49"}
+{"level":"info","message":"🔗 Health check: http://localhost:3000/health","timestamp":"2026-05-18 15:09:49"}
+{"level":"info","message":" M-Pesa server running on port 3000","timestamp":"2026-05-18 19:00:20"}
+{"level":"info","message":"📱 Environment: sandbox","timestamp":"2026-05-18 19:00:20"}
+{"level":"info","message":"🔗 Health check: http://localhost:3000/health","timestamp":"2026-05-18 19:00:20"}
+{"level":"info","message":" M-Pesa server running on port 3000","timestamp":"2026-05-18 19:00:30"}
+{"level":"info","message":"Environment: sandbox","timestamp":"2026-05-18 19:00:30"}
+{"level":"info","message":"🔗 Health check: http://localhost:3000/health","timestamp":"2026-05-18 19:00:30"}
+{"level":"info","message":"M-Pesa server running on port 3000","timestamp":"2026-05-18 19:00:33"}
+{"level":"info","message":"Environment: sandbox","timestamp":"2026-05-18 19:00:33"}
+{"level":"info","message":"🔗 Health check: http://localhost:3000/health","timestamp":"2026-05-18 19:00:33"}
+{"level":"info","message":"M-Pesa server running on port 3000","timestamp":"2026-05-18 19:00:38"}
+{"level":"info","message":"Environment: sandbox","timestamp":"2026-05-18 19:00:38"}
+{"level":"info","message":"Health check: http://localhost:3000/health","timestamp":"2026-05-18 19:00:38"}
+{"level":"info","message":"M-Pesa server running on port 3000","timestamp":"2026-05-18 19:00:45"}
+{"level":"info","message":"Environment: sandbox","timestamp":"2026-05-18 19:00:45"}
+{"level":"info","message":"Health check: http://localhost:3000/health","timestamp":"2026-05-18 19:00:45"}
+{"level":"info","message":"M-Pesa server running on port 3000","timestamp":"2026-05-18 19:00:48"}
+{"level":"info","message":"Environment: sandbox","timestamp":"2026-05-18 19:00:48"}
+{"level":"info","message":"Health check: http://localhost:3000/health","timestamp":"2026-05-18 19:00:48"}
+{"level":"info","message":"M-Pesa server running on port 3000","timestamp":"2026-05-18 19:00:53"}
+{"level":"info","message":"Environment: sandbox","timestamp":"2026-05-18 19:00:53"}
+{"level":"info","message":"Health check: http://localhost:3000/health","timestamp":"2026-05-18 19:00:53"}
+{"level":"info","message":"M-Pesa server running on port 3000","timestamp":"2026-05-18 19:10:58"}
+{"level":"info","message":"Environment: sandbox","timestamp":"2026-05-18 19:10:58"}
+{"level":"info","message":"Health check: http://localhost:3000/health","timestamp":"2026-05-18 19:10:58"}
+{"level":"info","message":"M-Pesa server running on port 3000","timestamp":"2026-05-18 22:26:24"}
+{"level":"info","message":"Environment: sandbox","timestamp":"2026-05-18 22:26:24"}
+{"level":"info","message":"Health check: http://localhost:3000/health","timestamp":"2026-05-18 22:26:24"}
+{"level":"debug","message":"Access token generated successfully","timestamp":"2026-05-18 22:27:24"}
+{"accountRef":"TestOrder","amount":10,"level":"info","message":"Initiating STK Push","phone":"254705076264","timestamp":"2026-05-18 22:27:24"}
+{"amount":10,"checkoutRequestId":"ws_CO_18052026222726804705076264","level":"info","message":"STK Push initiated","phone":"0705076264","timestamp":"2026-05-18 22:27:25"}
+{"level":"http","message":"::1 - - [18/May/2026:19:27:25 +0000] \"POST /api/mpesa/stk-push HTTP/1.1\" 200 344 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.120.0 Chrome/142.0.7444.265 Electron/39.8.8 Safari/537.36\"","timestamp":"2026-05-18 22:27:25"}
+{"level":"debug","message":"Access token generated successfully","timestamp":"2026-05-18 22:27:51"}
+{"checkoutRequestId":"ws_CO_18052026222726804705076264","level":"info","message":"Querying STK Push status","timestamp":"2026-05-18 22:27:51"}
+{"level":"http","message":"::1 - - [18/May/2026:19:27:52 +0000] \"POST /api/mpesa/query HTTP/1.1\" 200 527 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.120.0 Chrome/142.0.7444.265 Electron/39.8.8 Safari/537.36\"","timestamp":"2026-05-18 22:27:52"}
+{"level":"http","message":"::1 - - [18/May/2026:19:28:00 +0000] \"GET /api/mpesa/transactions HTTP/1.1\" 200 262 \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.120.0 Chrome/142.0.7444.265 Electron/39.8.8 Safari/537.36\"","timestamp":"2026-05-18 22:28:00"}
+{"level":"http","message":"::1 - - [18/May/2026:19:28:00 +0000] \"GET /api/mpesa/transactions HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.120.0 Chrome/142.0.7444.265 Electron/39.8.8 Safari/537.36\"","timestamp":"2026-05-18 22:28:00"}
+{"level":"http","message":"::1 - - [18/May/2026:19:28:05 +0000] \"GET /api/mpesa/transactions HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.120.0 Chrome/142.0.7444.265 Electron/39.8.8 Safari/537.36\"","timestamp":"2026-05-18 22:28:05"}
+{"level":"http","message":"::1 - - [18/May/2026:19:28:10 +0000] \"GET /api/mpesa/transactions HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.120.0 Chrome/142.0.7444.265 Electron/39.8.8 Safari/537.36\"","timestamp":"2026-05-18 22:28:10"}
+{"level":"http","message":"::1 - - [18/May/2026:19:28:15 +0000] \"GET /api/mpesa/transactions HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.120.0 Chrome/142.0.7444.265 Electron/39.8.8 Safari/537.36\"","timestamp":"2026-05-18 22:28:15"}
+{"level":"http","message":"::1 - - [18/May/2026:19:28:20 +0000] \"GET /api/mpesa/transactions HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.120.0 Chrome/142.0.7444.265 Electron/39.8.8 Safari/537.36\"","timestamp":"2026-05-18 22:28:20"}
+{"level":"http","message":"::1 - - [18/May/2026:19:28:20 +0000] \"GET /api/mpesa/transactions HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.120.0 Chrome/142.0.7444.265 Electron/39.8.8 Safari/537.36\"","timestamp":"2026-05-18 22:28:20"}
+{"level":"http","message":"::1 - - [18/May/2026:19:28:25 +0000] \"GET /api/mpesa/transactions HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.120.0 Chrome/142.0.7444.265 Electron/39.8.8 Safari/537.36\"","timestamp":"2026-05-18 22:28:25"}
+{"level":"http","message":"::1 - - [18/May/2026:19:28:30 +0000] \"GET /api/mpesa/transactions HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.120.0 Chrome/142.0.7444.265 Electron/39.8.8 Safari/537.36\"","timestamp":"2026-05-18 22:28:30"}
+{"level":"http","message":"::1 - - [18/May/2026:19:28:35 +0000] \"GET /api/mpesa/transactions HTTP/1.1\" 304 - \"http://localhost:5173/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.120.0 Chrome/142.0.7444.265 Electron/39.8.8 Safari/537.36\"","timestamp":"2026-05-18 22:28:35"}
+{"level":"info","message":"M-Pesa server running on port 3000","timestamp":"2026-05-18 22:28:40"}
+{"level":"info","message":"Environment: sandbox","timestamp":"2026-05-18 22:28:40"}
+{"level":"info","message":"Health check: http://localhost:3000/health","timestamp":"2026-05-18 22:28:40"}
