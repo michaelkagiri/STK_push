@@ -1,6 +1,7 @@
 import { useRef, useState } from "react";
 
-const AMOUNTS = [5,50, 100, 200, 500]; // keep in sync with the backend
+const API = import.meta.env.VITE_API_URL || "";
+const AMOUNTS = [5, 50, 100, 200, 500]; // keep in sync with the backend
 
 export default function PayBox() {
   const [amount, setAmount] = useState(null);
@@ -13,7 +14,7 @@ export default function PayBox() {
     if (!amount) return setState({ phase: "failed", msg: "Choose an amount first." });
     setState({ phase: "waiting", msg: "Check your phone and enter your M-Pesa PIN." });
     try {
-      const res = await fetch("/api/payments/pay", {
+      const res = await fetch(`${API}/api/payments/pay`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ amount, phone }),
@@ -32,7 +33,7 @@ export default function PayBox() {
     timer.current = setInterval(async () => {
       tries++;
       try {
-        const s = await (await fetch(`/api/payments/status/${id}`)).json();
+        const s = await (await fetch(`${API}/api/payments/status/${id}`)).json();
         if (s.status === "success") {
           clearInterval(timer.current);
           setState({ phase: "success", msg: `Payment received. Receipt ${s.receipt}.` });
