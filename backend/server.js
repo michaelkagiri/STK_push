@@ -5,7 +5,10 @@ import mongoose from "mongoose";
 import paymentRoutes from "./src/routes/payments.js";
 
 const app = express();
-app.use(cors());
+const allowed = (process.env.FRONTEND_URL || "")
+.split(",").map((s) => s.trim()).filter(Boolean);
+app.set("trust proxy", 1);
+app.use(cors({origin: allowed.length ? allowed : true}))
 app.use(express.json());
 
 app.use("/api/payments", paymentRoutes);

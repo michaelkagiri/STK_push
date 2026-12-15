@@ -1,14 +1,24 @@
 import { Router } from "express";
+import rateLimit from "express-rate-limit";
 import Payment from "../models/Payment.js";
 import { stkPush, normalizePhone } from "../mpesa.js";
 
 const router = Router();
 
 // The server decides which amounts are valid. Keep in sync with the frontend.
-const ALLOWED_AMOUNTS = [5,50, 100, 200, 500];
+const ALLOWED_AMOUNTS = [5, 50, 100, 200, 500];
+
+// Limit how often one visitor can trigger payment prompts
+const payLimiter = rateLimit({
+  windowMs: 10 * 60 * 1000,
+  limit: 5, // 5 attempts per IP every 10 minutes
+  standardHeaders: true,
+  legacyHeaders: false,
+  message: { error: "Too many attempts. Please try again in a few minutes." },
+});
 
 // Start a payment
-router.post("/pay", async (req, res) => {
+router.post("/pay", payLimiter, async (req, res) => {
   try {
     const amount = Number(req.body.amount);
     const phone = normalizePhone(req.body.phone);
@@ -19,13 +29,14 @@ router.post("/pay", async (req, res) => {
     if (r.ResponseCode !== "0") return res.status(502).json({ error: r.ResponseDescription });
 
     await Payment.create({
-      phone, amount,
+      phone,
+      amount,
       checkoutRequestId: r.CheckoutRequestID,
       merchantRequestId: r.MerchantRequestID,
     });
     res.json({ checkoutRequestId: r.CheckoutRequestID });
   } catch (e) {
-    console.error(e.response?.data || e.message);
+    console.error("Pay error:", e.config?.url, e.response?.status, e.response?.data ?? e.message);
     res.status(500).json({ error: "Could not start the payment. Try again." });
   }
 });
@@ -54,7 +65,9 @@ router.post("/callback", async (req, res) => {
       payment.resultDesc = cb.ResultDesc;
     }
     await payment.save();
-  } catch (e) { console.error(e); }
+  } catch (e) {
+    console.error("Callback error:", e);
+  }
 });
 
 // Frontend polls this
